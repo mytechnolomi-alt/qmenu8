@@ -1,0 +1,22 @@
+{
+    "name": "استارتر",
+    "name_en": "Starter",
+    "slug": "starter",
+    "version": "2.1.0",
+    "author": "QMenu",
+    "author_url": "",
+    "description": "قالب شیک و مدرن با طراحی تیره، انیمیشن‌های نرم، گالری تصاویر و پشتیبانی کامل از ویدئو",
+    "icon": "bi-stars",
+    "colors": ["#0f172a", "#6366f1", "#f8fafc"],
+    "features": [
+        "dark-mode",
+        "gallery-slider",
+        "video-support",
+        "variation-media",
+        "display-settings",
+        "responsive"
+    ],
+    "min_qmenu_version": "1.0.0",
+    "created_at": "2025-01-01",
+    "updated_at": "2026-02-25"
+}
